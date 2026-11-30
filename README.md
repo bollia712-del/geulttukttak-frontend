@@ -1,4 +1,3 @@
-
 # 글뚝딱 (Geulttukttak) Frontend V3
 
 AI 기반 맞춤형 메일 및 메시지 자동 작성 서비스입니다.
@@ -67,15 +66,8 @@ OpenAI API 키는 백엔드에서 관리하며, 프론트엔드에는 입력하�
 
 Windows PowerShell에서 아래 명령어를 순서대로 실행합니다.
 
-### 패키지 설치
-
 ```powershell
 npm.cmd install
-```
-
-### 개발 서버 실행
-
-```powershell
 npm.cmd run dev
 ```
 
@@ -119,6 +111,8 @@ GET /options의 응답에 포함된 code, label, content_max_length를 화면에
 POST /generate 요청에는 recipient, purpose, tone, content를 전달합니다.
 
 성공 응답의 제목, 인사, 본문, 끝인사, 전체 본문, placeholders, masking, profanity 정보를 처리합니다.
+
+선택지 조회 실패 시 기본 선택지와 재조회 안내를 표시합니다.
 
 ## 9. 오류 및 예외 처리
 
